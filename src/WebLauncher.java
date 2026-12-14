@@ -91,7 +91,8 @@ public class WebLauncher {
     }
 
     // Shows a question with buttons that ALWAYS appears on top. Returns the index of the
-    // chosen button, or -1 if the dialog was closed without choosing.
+    // chosen button, or -1 if the dial
+    // og was closed without choosing.
     private static int ask(String message, String title, String... options) {
         JOptionPane pane = new JOptionPane(message, JOptionPane.QUESTION_MESSAGE,
                 JOptionPane.DEFAULT_OPTION, null, options, options[0]);
@@ -104,6 +105,7 @@ public class WebLauncher {
         for (int i = 0; i < options.length; i++) {
             if (options[i].equals(value)) return i;
         }
+
         return -1;
     }
 
